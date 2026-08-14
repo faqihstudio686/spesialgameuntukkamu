@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Putri ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    overflow:hidden;
+    font-family:'Poppins',sans-serif;
+    color:white;
+
+    background:
+    radial-gradient(circle at 20% 20%,rgba(255,100,150,.25),transparent 30%),
+    radial-gradient(circle at 80% 80%,rgba(180,80,255,.18),transparent 30%),
+    linear-gradient(135deg,#120711,#321020,#160918);
+}
+
+/* ================= GLOW ================= */
+
+.bg-glow{
+    position:fixed;
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    background:rgba(255,60,130,.12);
+    filter:blur(80px);
+    animation:glow 6s infinite alternate;
+}
+
+.bg1{
+    top:-100px;
+    left:-100px;
+}
+
+.bg2{
+    right:-100px;
+    bottom:-100px;
+    animation-delay:2s;
+}
+
+@keyframes glow{
+
+    from{
+        transform:scale(.8);
+        opacity:.5;
+    }
+
+    to{
+        transform:scale(1.3);
+        opacity:1;
+    }
+
+}
+
+/* ================= PETALS ================= */
+
+.petal{
+    position:fixed;
+    top:-40px;
+    pointer-events:none;
+    z-index:1;
+    animation:fall linear forwards;
+}
+
+@keyframes fall{
+
+    0%{
+        transform:translateY(-50px) rotate(0deg);
+        opacity:0;
+    }
+
+    10%{
+        opacity:.9;
+    }
+
+    100%{
+        transform:translateY(110vh) rotate(720deg);
+        opacity:0;
+    }
+
+}
+
+/* ================= SCREEN ================= */
+
+.screen{
+    position:fixed;
+    inset:0;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    padding:25px;
+
+    transition:.7s;
+}
+
+.hidden{
+    opacity:0;
+    pointer-events:none;
+    transform:scale(1.08);
+}
+
+/* ================= CARD ================= */
+
+.card{
+
+    width:min(430px,100%);
+
+    padding:35px 25px;
+
+    text-align:center;
+
+    border:1px solid rgba(255,255,255,.15);
+
+    background:rgba(255,255,255,.07);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:30px;
+
+    box-shadow:
+    0 20px 80px rgba(0,0,0,.45),
+    inset 0 1px rgba(255,255,255,.15);
+
+    position:relative;
+
+    z-index:5;
+}
+
+/* ================= HEART ================= */
+
+.heart-main{
+
+    font-size:75px;
+
+    animation:heartbeat 1.5s infinite;
+
+    filter:
+    drop-shadow(
+        0 0 25px rgba(255,80,130,.7)
+    );
+}
+
+@keyframes heartbeat{
+
+    0%,100%{
+        transform:scale(1);
+    }
+
+    15%{
+        transform:scale(1.18);
+    }
+
+    30%{
+        transform:scale(1);
+    }
+
+    45%{
+        transform:scale(1.12);
+    }
+
+}
+
+/* ================= ROMANTIC FONT ================= */
+
+.script{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:58px;
+
+    line-height:1.1;
+
+    margin:15px 0;
+
+    text-shadow:
+    0 0 20px rgba(255,120,170,.5);
+}
+
+.subtitle{
+
+    color:#f6dce6;
+
+    font-size:14px;
+
+    line-height:1.8;
+
+    margin:15px auto 25px;
+
+    max-width:340px;
+}
+
+/* ================= BUTTON ================= */
+
+.btn{
+
+    border:none;
+
+    padding:14px 28px;
+
+    border-radius:50px;
+
+    color:white;
+
+    font-family:'Poppins',sans-serif;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    background:
+    linear-gradient(
+        135deg,
+        #ff477e,
+        #c52b70
+    );
+
+    box-shadow:
+    0 10px 30px rgba(255,50,120,.35);
+
+    transition:.3s;
+}
+
+.btn:hover{
+
+    transform:
+    translateY(-3px)
+    scale(1.03);
+
+    box-shadow:
+    0 15px 40px rgba(255,50,120,.5);
+}
+
+.btn:active{
+
+    transform:scale(.94);
+}
+
+.small{
+
+    font-size:11px;
+
+    opacity:.6;
+
+    margin-top:20px;
+}
+
+/* ================= GAME ================= */
+
+.game-card{
+
+    width:min(650px,100%);
+
+    height:min(700px,90vh);
+
+    position:relative;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    background:
+    rgba(20,5,18,.65);
+
+    border:
+    1px solid rgba(255,255,255,.13);
+
+    box-shadow:
+    0 20px 80px rgba(0,0,0,.5);
+
+    backdrop-filter:blur(15px);
+}
+
+/* ================= HEADER GAME ================= */
+
+.game-header{
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    padding:20px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    z-index:20;
+
+    background:
+    linear-gradient(
+        rgba(15,3,12,.8),
+        transparent
+    );
+}
+
+.stat{
+
+    padding:8px 15px;
+
+    border-radius:20px;
+
+    background:
+    rgba(255,255,255,.1);
+
+    font-size:13px;
+}
+
+/* ================= GAME AREA ================= */
+
+#gameArea{
+
+    position:absolute;
+
+    inset:0;
+
+    overflow:hidden;
+}
+
+/* ================= GAME HEART ================= */
+
+.game-heart{
+
+    position:absolute;
+
+    font-size:38px;
+
+    cursor:pointer;
+
+    user-select:none;
+
+    animation:
+    heartAppear .25s ease-out;
+
+    filter:
+    drop-shadow(
+        0 0 12px
+        rgba(255,60,120,.8)
+    );
+
+    z-index:10;
+}
+
+@keyframes heartAppear{
+
+    from{
+
+        transform:
+        scale(0)
+        rotate(-20deg);
+
+        opacity:0;
+    }
+
+    to{
+
+        transform:
+        scale(1)
+        rotate(0);
+
+        opacity:1;
+    }
+
+}
+
+/* ================= POP SCORE ================= */
+
+.pop{
+
+    position:absolute;
+
+    pointer-events:none;
+
+    font-weight:700;
+
+    color:#ff8eb0;
+
+    animation:
+    popUp .7s forwards;
+
+    z-index:30;
+}
+
+@keyframes popUp{
+
+    from{
+
+        transform:
+        translateY(0)
+        scale(.7);
+
+        opacity:1;
+    }
+
+    to{
+
+        transform:
+        translateY(-70px)
+        scale(1.3);
+
+        opacity:0;
+    }
+
+}
+
+/* ================= FINAL ================= */
+
+.final-card{
+
+    animation:
+    finalIn 1s ease;
+}
+
+@keyframes finalIn{
+
+    from{
+
+        transform:
+        scale(.7)
+        rotate(-3deg);
+
+        opacity:0;
+    }
+
+    to{
+
+        transform:
+        scale(1)
+        rotate(0);
+
+        opacity:1;
+    }
+
+}
+
+.love-message{
+
+    font-size:14px;
+
+    line-height:2;
+
+    color:#f8dfe9;
+
+    margin:20px 5px;
+}
+
+.signature{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:40px;
+
+    color:#ff9dbb;
+
+    margin-top:15px;
+
+    text-shadow:
+    0 0 15px
+    rgba(255,100,150,.5);
+}
+
+.developer{
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:11px;
+
+    letter-spacing:4px;
+
+    opacity:.65;
+
+    margin-top:-4px;
+}
+
+/* ================= SPARK ================= */
+
+.spark{
+
+    position:fixed;
+
+    pointer-events:none;
+
+    z-index:50;
+
+    animation:
+    spark .8s forwards;
+}
+
+@keyframes spark{
+
+    0%{
+
+        transform:
+        translate(0,0)
+        scale(1);
+
+        opacity:1;
+    }
+
+    100%{
+
+        transform:
+        translate(var(--x),var(--y))
+        scale(0);
+
+        opacity:0;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- GLOW -->
+
+<div class="bg-glow bg1"></div>
+<div class="bg-glow bg2"></div>
+
+
+<!-- ================= OPENING ================= -->
+
+<section
+id="opening"
+class="screen"
+>
+
+<div class="card">
+
+    <div class="heart-main">
+        ❤️
+    </div>
+
+    <div class="script">
+        For Putri
+    </div>
+
+    <p class="subtitle">
+
+        Aku punya sesuatu kecil
+        khusus buat kamu. 🌷
+
+        <br><br>
+
+        Tapi sebelum sampai ke
+        bagian akhirnya...
+
+        <br>
+
+        kamu harus melewati
+        satu permainan kecil dulu. 💌
+
+    </p>
+
+    <button
+    class="btn"
+    onclick="startGame()">
+
+        💌 Buka Surprise
+
+    </button>
+
+    <p class="small">
+
+        dibuat dengan sedikit kode
+        & banyak rasa ❤️
+
+    </p>
+
+</div>
+
+</section>
+
+
+<!-- ================= GAME ================= -->
+
+<section
+id="game"
+class="screen hidden"
+>
+
+<div class="game-card">
+
+    <div class="game-header">
+
+        <div class="stat">
+
+            ❤️ Score:
+            <b id="score">0</b>
+
+        </div>
+
+        <div class="stat">
+
+            ⏱️
+            <b id="time">20</b>s
+
+        </div>
+
+    </div>
+
+    <div id="gameArea"></div>
+
+</div>
+
+</section>
+
+
+<!-- ================= FINAL ================= -->
+
+<section
+id="final"
+class="screen hidden"
+>
+
+<div class="card final-card">
+
+    <div class="heart-main">
+        💖
+    </div>
+
+    <div class="script">
+        For Putri
+    </div>
+
+    <div class="love-message">
+
+        <p>
+
+            Selamat, Putri. 🥹❤️
+
+            <br>
+
+            Kamu berhasil mengumpulkan
+            semua hati yang bertebaran.
+
+        </p>
+
+        <br>
+
+        <p>
+
+            Tapi sebenarnya ada satu hal
+            yang nggak bisa aku masukkan
+            ke dalam game ini...
+
+        </p>
+
+        <br>
+
+        <p>
+
+            yaitu seberapa berharganya kamu.
+
+            🌷
+
+        </p>
+
+        <br>
+
+        <p>
+
+            Semoga setiap kali kamu melihat
+            halaman ini, kamu selalu ingat
+            kalau ada seseorang yang senang
+            banget bisa mengenal kamu. ❤️
+
+        </p>
+
+    </div>
+
+
+    <div class="signature">
+
+        Faqih
+
+        <div class="developer">
+
+            — DEVELOPER —
+
+        </div>
+
+    </div>
+
+
+    <br>
+
+    <button
+    class="btn"
+    onclick="restart()">
+
+        🔄 Main Lagi
+
+    </button>
+
+</div>
+
+</section>
+
+
+<script>
+
+/* ================= VARIABLE ================= */
+
+let score = 0;
+
+let time = 20;
+
+let gameTimer;
+
+let heartTimer;
+
+let gameRunning = false;
+
+
+/* ================= PETALS ================= */
+
+function createPetal(){
+
+    const petal =
+    document.createElement("div");
+
+    petal.className =
+    "petal";
+
+    const flowers =
+    [
+        "🌸",
+        "🌹",
+        "🌷",
+        "💮",
+        "✿"
+    ];
+
+    petal.innerHTML =
+    flowers[
+        Math.floor(
+            Math.random()
+            *
+            flowers.length
+        )
+    ];
+
+    petal.style.left =
+    Math.random()*100
+    + "vw";
+
+    petal.style.fontSize =
+    (12 + Math.random()*15)
+    + "px";
+
+    petal.style.animationDuration =
+    (5 + Math.random()*6)
+    + "s";
+
+    document.body.appendChild(
+        petal
+    );
+
+    setTimeout(()=>{
+
+        petal.remove();
+
+    },12000);
+}
+
+setInterval(
+    createPetal,
+    650
+);
+
+
+/* ================= START ================= */
+
+function startGame(){
+
+    document
+    .getElementById("opening")
+    .classList.add("hidden");
+
+
+    setTimeout(()=>{
+
+        document
+        .getElementById("game")
+        .classList.remove("hidden");
+
+        beginGame();
+
+    },500);
+
+}
+
+
+/* ================= GAME ================= */
+
+function beginGame(){
+
+    score = 0;
+
+    time = 20;
+
+    gameRunning = true;
+
+
+    document
+    .getElementById("score")
+    .textContent =
+    score;
+
+
+    document
+    .getElementById("time")
+    .textContent =
+    time;
+
+
+    const area =
+    document
+    .getElementById("gameArea");
+
+
+    area.innerHTML = "";
+
+
+    gameTimer =
+    setInterval(()=>{
+
+        time--;
+
+        document
+        .getElementById("time")
+        .textContent =
+        time;
+
+
+        if(time <= 0){
+
+            clearInterval(
+                gameTimer
+            );
+
+            clearInterval(
+                heartTimer
+            );
+
+            gameRunning = false;
+
+            setTimeout(
+                showFinal,
+                500
+            );
+
+        }
+
+    },1000);
+
+
+    heartTimer =
+    setInterval(
+        createHeart,
+        650
+    );
+
+
+    createHeart();
+    createHeart();
+
+}
+
+
+/* ================= HEART ================= */
+
+function createHeart(){
+
+    if(!gameRunning)
+        return;
+
+
+    const area =
+    document
+    .getElementById(
+        "gameArea"
+    );
+
+
+    const heart =
+    document.createElement(
+        "div"
+    );
+
+
+    heart.className =
+    "game-heart";
+
+
+    const hearts =
+    [
+        "❤️",
+        "💖",
+        "💗",
+        "💓",
+        "💘",
+        "💕"
+    ];
+
+
+    heart.innerHTML =
+    hearts[
+        Math.floor(
+            Math.random()
+            *
+            hearts.length
+        )
+    ];
+
+
+    const maxX =
+    area.clientWidth
+    - 50;
+
+
+    const maxY =
+    area.clientHeight
+    - 80;
+
+
+    heart.style.left =
+    Math.max(
+        10,
+        Math.random()*maxX
+    )
+    + "px";
+
+
+    heart.style.top =
+    Math.max(
+        80,
+        Math.random()*maxY
+    )
+    + "px";
+
+
+    heart.onclick =
+    function(e){
+
+        if(!gameRunning)
+            return;
+
+
+        score++;
+
+
+        document
+        .getElementById("score")
+        .textContent =
+        score;
+
+
+        createPop(
+            e.clientX,
+            e.clientY
+        );
+
+
+        createSpark(
+            e.clientX,
+            e.clientY
+        );
+
+
+        heart.remove();
+
+    };
+
+
+    area.appendChild(
+        heart
+    );
+
+
+    setTimeout(()=>{
+
+        if(heart.parentNode)
+            heart.remove();
+
+    },1500);
+
+}
+
+
+/* ================= SCORE POP ================= */
+
+function createPop(x,y){
+
+    const pop =
+    document.createElement(
+        "div"
+    );
+
+    pop.className =
+    "pop";
+
+    pop.innerHTML =
+    "+1 ❤️";
+
+    pop.style.left =
+    x + "px";
+
+    pop.style.top =
+    y + "px";
+
+
+    document.body.appendChild(
+        pop
+    );
+
+
+    setTimeout(()=>{
+
+        pop.remove();
+
+    },700);
+
+}
+
+
+/* ================= SPARK ================= */
+
+function createSpark(x,y){
+
+    const symbols =
+    [
+        "✦",
+        "✧",
+        "♡",
+        "✨",
+        "·"
+    ];
+
+
+    for(
+        let i=0;
+        i<8;
+        i++
+    ){
+
+        const spark =
+        document.createElement(
+            "div"
+        );
+
+
+        spark.className =
+        "spark";
+
+
+        spark.innerHTML =
+        symbols[
+            Math.floor(
+                Math.random()
+                *
+                symbols.length
+            )
+        ];
+
+
+        spark.style.left =
+        x + "px";
+
+        spark.style.top =
+        y + "px";
+
+
+        spark.style.setProperty(
+            "--x",
+            (
+                Math.random()*140
+                -70
+            )
+            + "px"
+        );
+
+
+        spark.style.setProperty(
+            "--y",
+            (
+                Math.random()*140
+                -70
+            )
+            + "px"
+        );
+
+
+        document.body.appendChild(
+            spark
+        );
+
+
+        setTimeout(()=>{
+
+            spark.remove();
+
+        },800);
+
+    }
+
+}
+
+
+/* ================= FINAL ================= */
+
+function showFinal(){
+
+    document
+    .getElementById("game")
+    .classList.add("hidden");
+
+
+    setTimeout(()=>{
+
+        document
+        .getElementById("final")
+        .classList.remove("hidden");
+
+
+        celebrate();
+
+    },500);
+
+}
+
+
+/* ================= CELEBRATION ================= */
+
+function celebrate(){
+
+    for(
+        let i=0;
+        i<35;
+        i++
+    ){
+
+        setTimeout(()=>{
+
+            const x =
+            Math.random()
+            *
+            window.innerWidth;
+
+
+            const y =
+            Math.random()
+            *
+            window.innerHeight;
+
+
+            createSpark(
+                x,
+                y
+            );
+
+        },i*70);
+
+    }
+
+}
+
+
+/* ================= RESTART ================= */
+
+function restart(){
+
+    document
+    .getElementById("final")
+    .classList.add("hidden");
+
+
+    setTimeout(()=>{
+
+        document
+        .getElementById("opening")
+        .classList.remove("hidden");
+
+    },500);
+
+}
+
+</script>
+
+</body>
+</html>
